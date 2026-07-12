@@ -4,7 +4,7 @@ public record DisplayTaskDto(
     int Id,
     string Name,
     string? Description,
-    string Staus,
+    string Status,
     string Priority,
     int PrioritySortOrder,
     DateOnly? Deadline,
